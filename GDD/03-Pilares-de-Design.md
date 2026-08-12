@@ -1,8 +1,7 @@
 # Pilares de Design
 
-Esses pilares ainda não foram formalizados pela equipe — esta página é um rascunho para a próxima reunião de design, com base nas decisões já tomadas.
-
-1. **Escopo realista para o time** — decisões de escopo (como adiar as águias) consideram as habilidades reais da equipe, não só a ambição de design.
-2. **Balanceamento tratável** — sistemas simples o bastante para testar e balancear com um time pequeno (ex.: economia de dois recursos em vez de quatro).
-3. **Híbrido RTS + TD** — 🔲 definir com mais precisão qual proporção de controle direto de unidades (RTS) vs. defesa estática (TD) o jogo terá.
-4. 🔲 (adicionar mais pilares conforme a equipe alinhar)
+1. **Defesa territorial em camadas** — proteger o ninho, os ovos e a comida; cada torre e unidade cobre uma ameaça diferente.
+2. **Decisões estratégicas** — equilíbrio entre economia, tropas, muralhas e tecnologia.
+3. **Inimigos com identidade própria** — cada facção exige uma resposta tática distinta.
+4. **Fantasia de sucata pós-apocalíptica** — armaduras e máquinas montadas com lixo humano, num mundo em ruínas.
+5. **Legibilidade** — o jogador precisa entender rápido de onde vem o ataque e como reagir.

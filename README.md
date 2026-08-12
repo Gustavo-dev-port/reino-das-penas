@@ -1,11 +1,11 @@
 # Reino das Penas 🕊️
 
-Protótipo de RTS/Tower Defense híbrido ambientado em um mundo paralelo onde os animais evoluíram inteligência de nível humano. Um reino medieval de pombos antropomórficos precisa se defender de facções de gatos e cães (águias entram em uma fase futura), misturando estratégia séria com humor.
+RTS/Tower Defense híbrido ambientado num mundo pós-apocalíptico onde a radiação de uma matriz energética humana acelerou a evolução de várias espécies. Um bando de pombos ocupa um lixão urbano abandonado e ergue sua "Pombópolis" com sucata humana, defendendo o território contra ondas de inimigos — a começar pelos ratos, liderados pelo Rato Rei do Lixão.
 
 ## Stack
-- **Engine:** Unity
+- **Engine:** Unity (C#)
 - **Versão do Unity:** 🔲 a definir
-- **Linguagem:** C#
+- **Estilo visual:** 2D/isométrico
 
 ## Equipe
 
@@ -19,7 +19,11 @@ Protótipo de RTS/Tower Defense híbrido ambientado em um mundo paralelo onde os
 Todo o Game Design Document está na pasta [`/GDD`](./GDD/00-Indice.md), dividido em páginas temáticas.
 
 ## Fluxo de trabalho
-Board kanban semanal — veja [`/docs/fluxo-de-trabalho-github.md`](./docs/fluxo-de-trabalho-github.md) para como configurar o GitHub Projects, labels e templates de issue.
+- **Quadro de tarefas:** Trello ou Notion (dia a dia da equipe)
+- **Comunicação:** Discord
+- **Código:** este repositório — considerar Git LFS para assets grandes (sprites, áudio)
+
+Veja [`/docs/fluxo-de-trabalho-github.md`](./docs/fluxo-de-trabalho-github.md) para labels, templates de issue e como o GitHub se encaixa no fluxo.
 
 ## Como rodar
 1. Clone o repositório

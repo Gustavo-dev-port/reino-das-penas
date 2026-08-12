@@ -14,5 +14,6 @@
 10. [Escopo do Protótipo](10-Escopo-do-Prototipo.md)
 11. [Papéis e Fluxo de Trabalho](11-Papeis-e-Fluxo-de-Trabalho.md)
 12. [Roadmap Futuro](12-Roadmap-Futuro.md)
+13. [Estrutura Futura do GDD](13-Estrutura-Futura-do-GDD.md)
 
 > 🔲 marca itens ainda em aberto, que precisam de decisão da equipe.

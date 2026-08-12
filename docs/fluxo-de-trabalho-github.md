@@ -1,16 +1,13 @@
 # Fluxo de Trabalho no GitHub
 
-## Board (GitHub Projects)
-Sugestão de colunas para o board kanban:
-- **Backlog**
-- **A Fazer** (priorizado para a semana)
-- **Em Andamento**
-- **Em Revisão**
-- **Concluído**
+## Ferramentas da equipe
+- **Quadro de tarefas:** Trello ou Notion — colunas: Ideias · Próximas tarefas · Em andamento · Em teste · Concluído · Problemas conhecidos (cada tarefa com um único responsável)
+- **Comunicação:** Discord
+- **Código:** GitHub (este repositório) — considerar Git LFS se forem versionar assets grandes (sprites, áudio)
 
-> Crie o board em `Projects` → `New project` → template `Board`, e vincule as issues do repositório a ele.
+O GitHub é usado principalmente para código, revisão de PRs e rastreamento técnico (bugs, tarefas de programação) — o board do dia a dia da equipe é o Trello/Notion.
 
-## Labels sugeridas
+## Labels sugeridas (issues do GitHub)
 - `design` — tarefas de GDD/balanceamento (Gustavo)
 - `core-systems` — sistemas centrais, IA, pathfinding (Guilherme)
 - `gameplay-tools` — UI, torres, integração de assets (Lucca)
@@ -24,5 +21,5 @@ Já incluídos em `.github/ISSUE_TEMPLATE/`:
 - `feature_request.md`
 - `task.md`
 
-## Rotina semanal sugerida
-🔲 a equipe define dia/horário fixo — sugestão: sync curta no início da semana para mover cards do Backlog para "A Fazer", e uma revisão no fim da semana para mover para "Concluído".
+## Rotina semanal
+Reunião de 30–45 min: cada pessoa mostra o que produziu, a equipe joga a versão atual, registra problemas, decide as três prioridades da próxima semana e distribui tarefas pequenas e verificáveis.

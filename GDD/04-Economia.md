@@ -1,15 +1,15 @@
 # Economia
 
-Sistema de dois recursos, simplificado a partir de um modelo anterior de quatro recursos para facilitar o balanceamento com um time pequeno.
+Apenas dois recursos na fase de protótipo — começar com muitos deixaria o balanceamento desnecessariamente complicado.
 
 ## Comida
-🔲 papel específico a definir — hipótese comum em RTS/TD: sustento de unidades e custo de treino de tropas.
+Recrutamento e manutenção de unidades.
 
 ## Sucata
-🔲 papel específico a definir — hipótese comum: custo de construção e upgrade de torres/estruturas.
+Construção de estruturas e tecnologias — e, na fantasia do jogo, é literalmente o material que cobre o mapa inteiro (o lixão).
 
-## Fontes de recurso
-🔲 a definir (produção passiva, coleta ativa, recompensa por onda, etc.)
+## Recurso futuro: Relíquias Humanas
+Recurso raro, pode entrar depois do protótipo, para melhorias especiais.
 
 ## Justificativa de design
-A troca de quatro recursos por dois foi feita para reduzir a complexidade de balanceamento no protótipo — um time pequeno testando um sistema mais simples consegue iterar mais rápido.
+A troca de um modelo anterior de quatro recursos por dois foi feita para reduzir a complexidade de balanceamento no protótipo — um time pequeno testando um sistema mais simples consegue iterar mais rápido.

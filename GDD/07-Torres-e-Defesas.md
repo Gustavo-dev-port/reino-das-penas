@@ -1,14 +1,17 @@
 # Torres e Defesas (Tower Defense)
 
-Página em aberto — a preencher pela equipe.
+## Defesas possíveis (Pombos)
+- **Torre de pedras**
+- **Balista de gravetos**
+- **Espantalho defensivo**
+- **Muralha de sucata**
+- **Armadilha de linha e sinos**
+- **Torre de vigia aérea**
 
-## Tipos de torre
-🔲 a definir
+## Escopo do protótipo
+Duas torres, entre as opções acima — 🔲 definir quais duas entram na primeira versão jogável.
 
-## Caminhos de upgrade
-🔲 a definir
-
-## Custos e balanceamento
+## Caminhos de upgrade e custos
 🔲 a definir (ligado à página de [Economia](04-Economia.md))
 
 > Área de responsabilidade principal: Lucca (mecânicas de torres).
